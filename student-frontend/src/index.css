@@ -1,0 +1,15 @@
+/* src/index.css */
+body {
+  background: #f5f7fa;
+}
+
+.table-responsive {
+  background: #fff;
+  padding: 0.25rem;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.container {
+  max-width: 1100px;
+}
